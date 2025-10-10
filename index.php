@@ -15,15 +15,32 @@ require  __DIR__ . ('/data.php');
 <body>
     <header>
      <div class="element">
-        <a href="index.php">Home</a>
+       <b> <a href="index.php">Home</a></b>
      </div>
      <div class="element">
-        <a href="about.php">About</a>
+        <b><a href= "about.php">About</a></b>
      </div>
     </header>
-    <div>
-    <img src=<?php echo $teams['Barcelona']['league']   ?> alt="image">
+    <div class="container">
+       <?php foreach ($teams as $team => $value) {
+          ?> <div class="card"><img src= <?php echo ($value['logo'])?> alt=<?php echo $team ?>>
+          <div class="container2">
+          <p>
+            League:  <b><?php echo ($value['league']) ?></b>
+          </p>
+         <p>
+            Ranking: <b><?php echo ($value['uefa-coefficient-ranking']) ?></b>
+          </p>
+           <p>
+            City: <b><?php echo ($value['city']) ?></b>
+          </p>
+         <p>
+            Official Site: <a href=<?php echo ($value['url'])   ?>><?php echo ($value['url']) ?></a>
+          </p>
+          </div>
+          </div><?php
+       }
+       ?>
     </div>
-    
 </body>
 </html>
