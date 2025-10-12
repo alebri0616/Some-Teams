@@ -58,3 +58,15 @@ footer{
     height: 10rem;
     background-color: rgb(146, 163, 169) ;
 }
+.header_image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+    height: 40rem;
+    border: solid rgb(14, 14, 59) 0.5rem; 
+    border-bottom-left-radius:  1rem;
+    border-bottom-right-radius:  1rem;
+    background-image: url(https://www.arsenal.com/sites/default/files/shorthand/stories/JT2Rr6Lvaf/2023-09-19T11%3A37%3A37.746Z/assets/RFfilWzU53/uefa-champions-league-star-football-logo-8dv90jbvwwhzp9c0-2560x1440.jpg);
+    color: white;
+}

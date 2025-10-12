@@ -25,7 +25,9 @@ require  __DIR__ . ('/data.php');
      </div>
    </nav>
     <header>
-    
+     <div class="header_image">
+<b><h1>Womens Champions League</h1></b>
+     </div>
     </header>
     <div class="container">
        <?php foreach ($teams as $team => $value) {
@@ -49,7 +51,7 @@ require  __DIR__ . ('/data.php');
        ?>
     </div>
     <footer>
-
+     
     </footer>
 </body>
 </html>
