@@ -1,5 +1,5 @@
 <?php
-require  __DIR__ . ('/data.php');
+require  __DIR__ . '/data.php';
 
 
 ?>
@@ -7,7 +7,7 @@ require  __DIR__ . ('/data.php');
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-6">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Document</title>
@@ -32,28 +32,30 @@ require  __DIR__ . ('/data.php');
     <div class="container">
        <?php foreach ($teams as $team => $value) {
           ?> <div class="card"><img src= <?php echo ($value['logo'])?> alt=<?php echo $team ?>>
+          
           <div class="container2">
             
           <p>
-            League:  <b><?php echo ($value['league']) ?></b>
+            <u>League</u> <br> <b><?php echo ($value['league']) ?></b>
           </p>
          <p>
-            Ranking: <b><?php echo ($value['uefa-coefficient-ranking']) ?></b>
+            <u>Ranking</u> <br> <b><?php echo ($value['uefa-coefficient-ranking']) ?></b>
           </p>
            <p>
-            City: <b><?php echo ($value['city']) ?></b>
+            <u>City</u> <br> <b><?php echo ($value['city']) ?></b>
           </p>
          <p>
-            Official Site: <a href=<?php echo ($value['url'])   ?>><?php echo ($value['url']) ?></a>
+            <u>Official Site</u> <br> <a href=<?php echo ($value['url'])   ?>><?php echo ($value['url']) ?></a>
           </p>
-          Opponent:
+          <div class="opponentslist">
+           <u>Upcoming Opponents</u>
           <br>
             <?php foreach ($value['opponents'] as $opponentValue) {
                 echo "<br>" . $opponentValue;
             }
             ?>
           </div>
-
+            </div>
           </div><?php
        }
        ?>

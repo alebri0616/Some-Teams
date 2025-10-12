@@ -17,7 +17,7 @@ nav{
     top: 0px;
    background-color: rgb(146, 163, 169);
    padding: 1rem;
-  
+  z-index: 1000;
 
 
 }
@@ -33,10 +33,12 @@ nav{
     border-radius: 2rem;
     margin: 1rem;
     box-shadow: -13px 14px 13px 0px #0000000A;
+    position: relative;
+    
 }
 img{
     
-    height: 15rem;
+    height: 10rem;
     padding: 1rem;
  
 
@@ -82,4 +84,11 @@ footer{
     -2px  2px 0 black,
      2px  2px 0 black;
 
+}
+.opponentslist{
+    position: absolute;
+    right: 40px;
+    top: 20px;
+    color: rgb(223, 19, 19);
+    font-size: 18px;
 }

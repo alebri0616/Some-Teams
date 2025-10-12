@@ -1,1 +1,1 @@
-# Some-Teams 
+# Some-Teams This website lists all of the women champions league teams. It also includes their league, rank, city, official site and upcoming opponents.
