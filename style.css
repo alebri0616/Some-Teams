@@ -35,7 +35,8 @@ nav{
     box-shadow: -13px 14px 13px 0px #0000000A;
 }
 img{
-    width: 25%;
+    
+    height: 15rem;
     padding: 1rem;
  
 
@@ -50,11 +51,15 @@ img{
   font-weight: 400;
   font-style: normal;
 }
-a{
+p a{
     text-decoration: none;
     color: lightgray;
 }
 footer{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    color: rgb(255, 255, 255);
     height: 10rem;
     background-color: rgb(146, 163, 169) ;
 }
@@ -69,4 +74,12 @@ footer{
     border-bottom-right-radius:  1rem;
     background-image: url(https://www.arsenal.com/sites/default/files/shorthand/stories/JT2Rr6Lvaf/2023-09-19T11%3A37%3A37.746Z/assets/RFfilWzU53/uefa-champions-league-star-football-logo-8dv90jbvwwhzp9c0-2560x1440.jpg);
     color: white;
+}
+.header_image h1{
+     text-shadow:
+    -2px -2px 0 black,
+     2px -2px 0 black,
+    -2px  2px 0 black,
+     2px  2px 0 black;
+
 }

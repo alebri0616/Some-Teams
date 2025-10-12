@@ -33,6 +33,7 @@ require  __DIR__ . ('/data.php');
        <?php foreach ($teams as $team => $value) {
           ?> <div class="card"><img src= <?php echo ($value['logo'])?> alt=<?php echo $team ?>>
           <div class="container2">
+            
           <p>
             League:  <b><?php echo ($value['league']) ?></b>
           </p>
@@ -45,13 +46,20 @@ require  __DIR__ . ('/data.php');
          <p>
             Official Site: <a href=<?php echo ($value['url'])   ?>><?php echo ($value['url']) ?></a>
           </p>
+          Opponent:
+          <br>
+            <?php foreach ($value['opponents'] as $opponentValue) {
+                echo "<br>" . $opponentValue;
+            }
+            ?>
           </div>
+
           </div><?php
        }
        ?>
     </div>
     <footer>
-     
+     &copy; Womens Champions League
     </footer>
 </body>
 </html>
