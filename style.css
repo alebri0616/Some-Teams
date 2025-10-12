@@ -62,7 +62,7 @@ footer{
     justify-content: end;
     align-items: end;
     color: rgb(255, 255, 255);
-    height: 10rem;
+    height: 5rem;
     background-color: rgb(146, 163, 169) ;
 }
 .header_image{
@@ -91,4 +91,17 @@ footer{
     top: 20px;
     color: rgb(223, 19, 19);
     font-size: 18px;
+}
+main{
+    display: flex;
+    justify-content: center;
+    height: 20rem;
+    font-size: 3rem;
+    background-color: #0000000A;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    font-size: large;
+    background-color: #0000000A;
 }
